@@ -1,0 +1,17 @@
+# Secret never checked into git. Add your secrets to .env file and add .env to .gitignore.
+.env
+uv.lock
+
+# python compiled files
+__pycache__/
+*.py[cod]
+
+# virtual environment
+venv/
+.venv/
+.env/
+
+# Editor OS/Noise
+.DS_Store
+.idea/
+.vscode/
